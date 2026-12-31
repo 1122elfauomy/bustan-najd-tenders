@@ -1,0 +1,592 @@
+[
+ {
+  "name": "مؤسسة نيكست فيكس للمقاولات",
+  "appearances": 1,
+  "lowestCount": 1,
+  "lowestRate": 100,
+  "avgRank": 1,
+  "avgDiffPct": 0.0,
+  "medianPrice": 68425.0,
+  "agenciesLowest": "الشؤون الصحیة بوزارة الحرس الوطني (1)"
+ },
+ {
+  "name": "مؤسسة عبدالرحمن علي محمد الهلالي للمقاولات",
+  "appearances": 1,
+  "lowestCount": 1,
+  "lowestRate": 100,
+  "avgRank": 1,
+  "avgDiffPct": 0.0,
+  "medianPrice": 243575.75,
+  "agenciesLowest": "بلدية البرك (1)"
+ },
+ {
+  "name": "مؤسسة الميثاق العصري للمقاولات",
+  "appearances": 1,
+  "lowestCount": 1,
+  "lowestRate": 100,
+  "avgRank": 1,
+  "avgDiffPct": 0.0,
+  "medianPrice": 91741.25,
+  "agenciesLowest": "بلدية الشبحة (1)"
+ },
+ {
+  "name": "مؤسسة نخبة الامال للتجارة",
+  "appearances": 1,
+  "lowestCount": 1,
+  "lowestRate": 100,
+  "avgRank": 1,
+  "avgDiffPct": 0.0,
+  "medianPrice": 793500.0,
+  "agenciesLowest": "أمانة منطقة الرياض (1)"
+ },
+ {
+  "name": "مؤسسة سالم سلمان السلمان للمقاولات",
+  "appearances": 1,
+  "lowestCount": 1,
+  "lowestRate": 100,
+  "avgRank": 1,
+  "avgDiffPct": 0.0,
+  "medianPrice": 2086100.0,
+  "agenciesLowest": "بلدية العيساوية (1)"
+ },
+ {
+  "name": "مؤسسة الابتكارات الوطنية للمشاريع",
+  "appearances": 1,
+  "lowestCount": 1,
+  "lowestRate": 100,
+  "avgRank": 1,
+  "avgDiffPct": 0.0,
+  "medianPrice": 13984.0,
+  "agenciesLowest": "مستشفى خميس مشيط (1)"
+ },
+ {
+  "name": "شركة سعودي سبيشالايزد أوبريشنز آند مينتينانس",
+  "appearances": 1,
+  "lowestCount": 1,
+  "lowestRate": 100,
+  "avgRank": 1,
+  "avgDiffPct": 0.0,
+  "medianPrice": 1522805.65,
+  "agenciesLowest": "المديرية العامة للجوازات (1)"
+ },
+ {
+  "name": "مؤسسة شبكة الركائز",
+  "appearances": 1,
+  "lowestCount": 1,
+  "lowestRate": 100,
+  "avgRank": 1,
+  "avgDiffPct": 0.0,
+  "medianPrice": 179170.0,
+  "agenciesLowest": "بلدية بداء (1)"
+ },
+ {
+  "name": "شركة تاموينكس للمقاولات",
+  "appearances": 1,
+  "lowestCount": 1,
+  "lowestRate": 100,
+  "avgRank": 1,
+  "avgDiffPct": 0.0,
+  "medianPrice": 21735.0,
+  "agenciesLowest": "تجمع الرياض الصحي الأول (1)"
+ },
+ {
+  "name": "شركة المدارات السعودية للتجارة والاستيراد المحدودة شركة شخص واحد",
+  "appearances": 4,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 7,
+  "avgDiffPct": 47.0,
+  "medianPrice": 270754.85,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة قصر العدد التجارية",
+  "appearances": 2,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 10,
+  "avgDiffPct": 91.1,
+  "medianPrice": 320211.5,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة اعمال لامه للتجارة",
+  "appearances": 2,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 2.5,
+  "avgDiffPct": 21.5,
+  "medianPrice": 165071.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة مصادر القوه للتجارة",
+  "appearances": 2,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 3,
+  "avgDiffPct": 29.2,
+  "medianPrice": 658950.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة وكالة سهلة للتجارة",
+  "appearances": 2,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 8,
+  "avgDiffPct": 48.2,
+  "medianPrice": 775732.5,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة هامات الذهبية للمقاولات العامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 2,
+  "avgDiffPct": 41.7,
+  "medianPrice": 96945.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة ايفرست للمقاولات العامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 3,
+  "avgDiffPct": 45.4,
+  "medianPrice": 99475.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة قمه الواصل للمقاولات",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 4,
+  "avgDiffPct": 60.6,
+  "medianPrice": 109899.75,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة سان المتحدة للمقاولات العامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 5,
+  "avgDiffPct": 105.5,
+  "medianPrice": 140645.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة أساس عزم البناء للمقاولات العامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 2,
+  "avgDiffPct": 22.4,
+  "medianPrice": 298147.85,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة محمد عبدالعزيز الفوزان",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 3,
+  "avgDiffPct": 24.6,
+  "medianPrice": 303582.75,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة توريدات العاصمه للتجارة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 5,
+  "avgDiffPct": 53.0,
+  "medianPrice": 372720.75,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة الأفضل الثانية للتجارة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 6,
+  "avgDiffPct": 76.4,
+  "medianPrice": 429599.18,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة اصل المبنى للمقاولات شركة شخص واحد",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 3,
+  "avgDiffPct": 21.6,
+  "medianPrice": 111550.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة فانوس العرب للتجارة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 4,
+  "avgDiffPct": 38.5,
+  "medianPrice": 127075.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة عبدالرحمن بن أحمد بن شبير السيد التجارية",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 5,
+  "avgDiffPct": 39.1,
+  "medianPrice": 127650.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة ابراج التيار للمقاولات",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 6,
+  "avgDiffPct": 41.3,
+  "medianPrice": 129605.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة بساتين الخليج للمقاولات",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 7,
+  "avgDiffPct": 45.2,
+  "medianPrice": 133227.5,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة المواد الاحترافية للتجارة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 8,
+  "avgDiffPct": 48.7,
+  "medianPrice": 136401.5,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة المكانز التجارية",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 9,
+  "avgDiffPct": 50.1,
+  "medianPrice": 137735.5,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة نبراس الرؤيا التجارية",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 10,
+  "avgDiffPct": 51.1,
+  "medianPrice": 138646.3,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة أعماق الخليج المحدودة شخص واحد",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 11,
+  "avgDiffPct": 61.0,
+  "medianPrice": 147660.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة هسكو للمقاولات العامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 14,
+  "avgDiffPct": 92.3,
+  "medianPrice": 176433.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة عبدالرحمن عبد العزيز على الداود للمقاولات",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 15,
+  "avgDiffPct": 149.9,
+  "medianPrice": 229258.25,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة تصارم للمقاولات",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 2,
+  "avgDiffPct": 0.6,
+  "medianPrice": 798100.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة كابلات الاشراق",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 3,
+  "avgDiffPct": 37.1,
+  "medianPrice": 1087900.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة مصدر الوطنية",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 5,
+  "avgDiffPct": 43.2,
+  "medianPrice": 1136200.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة مصدر لمواد البناء مساهمة مقفلة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 6,
+  "avgDiffPct": 46.1,
+  "medianPrice": 1159200.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة محمد هادي الرشيد وشركاه",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 7,
+  "avgDiffPct": 46.4,
+  "medianPrice": 1161500.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة نخبة اعمال الجزيرة التجارية",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 9,
+  "avgDiffPct": 56.1,
+  "medianPrice": 1238550.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة إئتلاف الإنشاءات المحدودة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 10,
+  "avgDiffPct": 59.4,
+  "medianPrice": 1265000.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة سماء المشرق للمقاولات العامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 2,
+  "avgDiffPct": 12.2,
+  "medianPrice": 2340250.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة رعايات الطبية",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 2,
+  "avgDiffPct": 208.4,
+  "medianPrice": 43125.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة ثلاثية البعد",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 3,
+  "avgDiffPct": 228.1,
+  "medianPrice": 45879.25,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة عبدالله صالح سميتان النهدي للخدمات الطبية",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 4,
+  "avgDiffPct": 290.6,
+  "medianPrice": 54625.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة نبع الحلول للتجارة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 5,
+  "avgDiffPct": 327.6,
+  "medianPrice": 59800.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة بروج تك",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 2,
+  "avgDiffPct": 30.4,
+  "medianPrice": 1985880.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة الحلول الذكية المتقدمة المحدودة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 3,
+  "avgDiffPct": 54.4,
+  "medianPrice": 2351956.33,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة المرافق المتحدة للمقاولات",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 4,
+  "avgDiffPct": 108.5,
+  "medianPrice": 3175384.4,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة اللمعه الدائمة للصيانة والنظافة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 5,
+  "avgDiffPct": 110.1,
+  "medianPrice": 3199458.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة عبدالله عبدالكريم العثيم المتحدة مساهمة مقفلة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 6,
+  "avgDiffPct": 145.1,
+  "medianPrice": 3732484.19,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة أكون للأمن والسلامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 7,
+  "avgDiffPct": 196.3,
+  "medianPrice": 4511881.05,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة سارة الدولية للتجارة والمقاولات شركة شخص واحد",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 8,
+  "avgDiffPct": 223.5,
+  "medianPrice": 4925935.95,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة قمة المجدل للمقاولات",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 6,
+  "avgDiffPct": 43.7,
+  "medianPrice": 257485.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة رزق للتجارة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 7,
+  "avgDiffPct": 49.6,
+  "medianPrice": 267973.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة دروب البنيان",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 8,
+  "avgDiffPct": 51.1,
+  "medianPrice": 270767.5,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة الجذر التربيعي التجارية",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 9,
+  "avgDiffPct": 53.8,
+  "medianPrice": 275630.85,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة واحة نجد للمقاولات العامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 10,
+  "avgDiffPct": 85.1,
+  "medianPrice": 331660.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة ضمان الطاقة التجارية",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 2,
+  "avgDiffPct": 8.7,
+  "medianPrice": 23632.5,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة خالد عبدالعزيز السليم للتجارة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 3,
+  "avgDiffPct": 138.1,
+  "medianPrice": 51750.0,
+  "agenciesLowest": ""
+ }
+]
