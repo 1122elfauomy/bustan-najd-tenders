@@ -1,0 +1,52 @@
+[
+ {
+  "name": "مؤسسة نيكست فيكس للمقاولات",
+  "appearances": 1,
+  "lowestCount": 1,
+  "lowestRate": 100,
+  "avgRank": 1,
+  "avgDiffPct": 0.0,
+  "medianPrice": 68425.0,
+  "agenciesLowest": "الشؤون الصحیة بوزارة الحرس الوطني (1)"
+ },
+ {
+  "name": "مؤسسة هامات الذهبية للمقاولات العامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 2,
+  "avgDiffPct": 41.7,
+  "medianPrice": 96945.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة ايفرست للمقاولات العامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 3,
+  "avgDiffPct": 45.4,
+  "medianPrice": 99475.0,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "مؤسسة قمه الواصل للمقاولات",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 4,
+  "avgDiffPct": 60.6,
+  "medianPrice": 109899.75,
+  "agenciesLowest": ""
+ },
+ {
+  "name": "شركة سان المتحدة للمقاولات العامة",
+  "appearances": 1,
+  "lowestCount": 0,
+  "lowestRate": 0,
+  "avgRank": 5,
+  "avgDiffPct": 105.5,
+  "medianPrice": 140645.0,
+  "agenciesLowest": ""
+ }
+]
