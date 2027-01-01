@@ -53,6 +53,23 @@ BASE_HEADERS = {
 _opener = None
 
 
+def fmt_date(x):
+    m=re.match(r"(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})", str(x or ""))
+    return f"{m.group(3)}/{m.group(2)}/{m.group(1)} الساعة {m.group(4)}:{m.group(5)}" if m else str(x or "")
+
+def parse_deadline(x):
+    m=re.match(r"(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})", str(x or ""))
+    if not m: return None
+    return datetime(int(m.group(1)),int(m.group(2)),int(m.group(3)),int(m.group(4)),int(m.group(5)),tzinfo=SA_TZ)
+
+def remaining_text(t):
+    dl=parse_deadline(t.get("deadline")); now=datetime.now(SA_TZ)
+    if not dl: return f"متبقي {t.get('remaining')} يوم"
+    sec=(dl-now).total_seconds()
+    if sec<=0: return "أُغلقت"
+    if sec<86400: return f"متبقي {max(1,int(sec//3600))} ساعة"
+    return f"متبقي {int(sec//86400)} يوم"
+
 def opener():
     global _opener
     if _opener is None:
@@ -175,7 +192,8 @@ def fetch_open():
             if not cat:
                 continue
             obj = to_tender(t, cat)
-            if obj["remaining"] < 0 or not obj["ref"] or obj["ref"] in found:
+            dl = parse_deadline(obj.get("deadline"))
+            if obj["remaining"] < 0 or (dl and dl <= datetime.now(SA_TZ)) or not obj["ref"] or obj["ref"] in found:
                 continue
             found[obj["ref"]] = obj
         time.sleep(1)
@@ -307,10 +325,10 @@ def dashboard_html(tenders, archive, competitors, now_str):
         cards.append(f"""<article{urgent} data-cat="{esc(t['category'])}">
 <h3>{esc(t['name'])}</h3>
 <p class="meta">{esc(t['category'])} | {esc(t['agency'])} | مرجع {esc(t['ref'])}</p>
-<p>آخر موعد تقديم: <b>{esc(str(t['deadline'])[:16])}</b> ({esc(t['deadlineHijri'])}) — متبقي <b>{t['remaining']}</b> يوم</p>
+<p>آخر موعد تقديم: <b>{esc(fmt_date(t['deadline']))}</b> ({esc(t['deadlineHijri'])}) — <b>{remaining_text(t)}</b></p>
 <p>قيمة الوثائق: {fmt_num(t['booklet'])} ريال | درجة الفرصة: <b>{score}/100</b> ({esc('، '.join(reasons))})</p>
 <p><a href="{esc(t['link'])}" target="_blank" rel="noopener">فتح المنافسة في اعتماد</a></p>
-<p class="note">جدول الكميات والكراسة بعد تسجيل دخول المورد وشراء الوثائق داخل اعتماد.</p>
+<p class="note">جدول الكميات والكراسة داخل المنافسة بعد تسجيل دخول المورد في اعتماد.</p>
 </article>""")
     comp_rows = "".join(
         f"<tr><td>{esc(c['name'])}</td><td>{c['appearances']}</td><td>{c['lowestCount']}</td>"
@@ -338,7 +356,7 @@ a{{color:#0b1f3a;font-weight:bold}}
 </style></head><body>
 <header><h1>مناقصات بستان نجد</h1>
 <p>PS | إنارة شوارع - طاقة شمسية - كهرباء - أثاث شوارع - إنارة ملاعب | بريدة، القصيم</p>
-<p>آخر تحديث: {esc(now_str)} (بتوقيت السعودية) | مناقصات مفتوحة مطابقة: {len(tenders)}</p></header>
+<p>آخر فحص: {esc(now_str)} (بتوقيت السعودية) | مناقصات مفتوحة مطابقة: {len(tenders)}</p><p>البرنامج يعمل تلقائيًا خلف هذه اللوحة على GitHub ويفحص اعتماد كل 5 دقائق تقريبًا، وينبّهك تيليجرام بالجديد وقرب الإغلاق. كل بطاقة منافسة: اضغط «فتح المنافسة في اعتماد» للدخول بحساب المورد وتنزيل جدول الكميات والكراسة.</p></header>
 <div class="sadu"></div><main>
 <div class="filters"><button onclick="filterCat('')">الكل</button>{cats}</div>
 {''.join(cards) if cards else '<p>لا توجد مناقصات مطابقة مفتوحة حاليًا.</p>'}
@@ -427,12 +445,12 @@ def main():
         lines = ["🏗️ مناقصات بستان نجد — تنبيه جديد"]
         for t in new[:10]:
             lines.append(f"\n🆕 {t['name']}\n{t['agency']} | {t['category']} | "
-                         f"آخر موعد {str(t['deadline'])[:16]} (متبقي {t['remaining']} يوم) | "
+                         f"آخر موعد {fmt_date(t['deadline'])} (متبقي {t['remaining']} يوم) | "
                          f"وثائق {fmt_num(t['booklet'])} ريال\n{t['link']}")
         for t, d in closing[:10]:
             if t not in new:
                 lines.append(f"\n⏰ قرب إغلاق ({t['remaining']} يوم): {t['name']}\n"
-                             f"{t['agency']} | آخر موعد {str(t['deadline'])[:16]}\n{t['link']}")
+                             f"{t['agency']} | آخر موعد {fmt_date(t['deadline'])}\n{t['link']}")
         telegram_send("\n".join(lines))
     elif first_run:
         log(f"First run: seeding baseline with {len(tenders)} tenders, no alerts")
@@ -440,21 +458,30 @@ def main():
     # توقيع البيانات: لا نعيد كتابة الملفات إن لم يتغير شيء، حتى لا تمتلئ
     # المستودع بكوميت كل 5 دقائق
     signature = hashlib.sha256(json.dumps(
-        {"t": [(t["ref"], t["deadline"], t["booklet"]) for t in tenders],
-         "a": sorted(archive_map.keys())},
+        {"t": [(t["ref"], t["deadline"], t["booklet"], remaining_text(t)) for t in tenders],
+         "a": [(k, len(v.get("bidders", []))) for k, v in sorted(archive_map.items())]},
         ensure_ascii=False, sort_keys=True).encode()).hexdigest()
-    if signature == state.get("signature") and os.path.exists(os.path.join(DOCS_DIR, "index.html")):
-        log("No data change since last check; files untouched")
+    last_check = state.get("lastCheck")
+    heartbeat_due = True
+    try:
+        heartbeat_due = True  # تحديث اللوحة وآخر فحص مع كل تشغيل (كل 5 دقائق) بطلب محمود
+    except Exception:
+        heartbeat_due = True
+    if signature == state.get("signature") and not heartbeat_due and os.path.exists(os.path.join(DOCS_DIR, "index.html")):
+        # احفظ حالة التنبيهات حتى لا يتكرر تنبيه قرب الإغلاق كل فحص
+        save_json(STATE_FILE, {**state, "known": [t["ref"] for t in tenders], "alerted": alerted})
+        log("No data change since last check; dashboard heartbeat not due")
         return 0
 
     save_json(ARCHIVE_FILE, archive)
     save_json(os.path.join(DATA_DIR, "tenders.json"), tenders)
     save_json(os.path.join(DATA_DIR, "competitors.json"), competitors)
     save_json(STATE_FILE, {"known": [t["ref"] for t in tenders], "alerted": alerted,
-                           "signature": signature, "lastChange": now.isoformat()})
+                           "signature": signature, "lastChange": now.isoformat(),
+                           "lastCheck": now.isoformat()})
     with open(os.path.join(DOCS_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(dashboard_html(tenders, archive, competitors,
-                               now.strftime("%Y-%m-%d %H:%M")))
+                               now.strftime("%d/%m/%Y الساعة %H:%M")))
     with open(os.path.join(DATA_DIR, "tenders.csv"), "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
         w.writerow(["المرجع", "الاسم", "الجهة", "المجال", "آخر موعد", "متبقي يوم",
